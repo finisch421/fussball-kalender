@@ -579,6 +579,22 @@ STATUS:CONFIRMED
 X-FK-TEAM:alemannia-aachen-m1
 END:VEVENT
 BEGIN:VEVENT
+UID:alemannia-aachen-m1-sc-08-elsdorf-m1-alemannia-aachen-m1-270217@fussbal
+ l-kalender
+DTSTAMP:20260101T000000Z
+SUMMARY:Aachen | ⚽️ SC 08 Elsdorf - Alemannia Aachen
+DESCRIPTION:Turnierspiel: Mittelrheinpokal\; Alle Infos findest du auf FuPa
+ : https://www.fupa.net/match/sc-08-elsdorf-m1-alemannia-aachen-m1-270217?u
+ tm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
+URL:https://www.fupa.net/match/sc-08-elsdorf-m1-alemannia-aachen-m1-270217?
+ utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
+DTSTART;TZID=Europe/Berlin:20270217T000000
+DTEND;TZID=Europe/Berlin:20270217T020000
+LOCATION:Jean-Klütsch Platz\, 50189 Elsdorf
+STATUS:CONFIRMED
+X-FK-TEAM:alemannia-aachen-m1
+END:VEVENT
+BEGIN:VEVENT
 UID:alemannia-aachen-m1-ssv-jahn-regensburg-m1-alemannia-aachen-m1-270220@f
  ussball-kalender
 DTSTAMP:20260101T000000Z
