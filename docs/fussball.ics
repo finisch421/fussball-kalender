@@ -1543,8 +1543,8 @@ DESCRIPTION:14. Spieltag: Kreisliga B2 Düren\; Alle Infos findest du auf F
  206?utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
 URL:https://www.fupa.net/match/fc-golzheim-m2-rhenania-girbelsrath-m1-26120
  6?utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-DTSTART;TZID=Europe/Berlin:20261206T121500
-DTEND;TZID=Europe/Berlin:20261206T134500
+DTSTART;TZID=Europe/Berlin:20261206T113000
+DTEND;TZID=Europe/Berlin:20261206T130000
 LOCATION:Herderstraße\, 52399 Merzenich
 STATUS:CONFIRMED
 X-FK-TEAM:fc-golzheim-m2
@@ -1804,6 +1804,22 @@ DTEND;TZID=Europe/Berlin:20270123T170000
 LOCATION:Mercedesstraße 87\, 70372 Stuttgart
 STATUS:CONFIRMED
 X-FK-TEAM:fc-bayern-muenchen-m1
+END:VEVENT
+BEGIN:VEVENT
+UID:fc-golzheim-m2-alemannia-lendersdorf-m2-fc-golzheim-m2-270124@fussball-
+ kalender
+DTSTAMP:20260101T000000Z
+SUMMARY:Golzheim 2 | ⚽️ Alemannia Lendersdorf II - FC Golzheim II
+DESCRIPTION:Testspiel: Testspiele\; Alle Infos findest du auf FuPa: https:/
+ /www.fupa.net/match/alemannia-lendersdorf-m2-fc-golzheim-m2-270124?utm_sou
+ rce=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
+URL:https://www.fupa.net/match/alemannia-lendersdorf-m2-fc-golzheim-m2-2701
+ 24?utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
+DTSTART;TZID=Europe/Berlin:20270124T123000
+DTEND;TZID=Europe/Berlin:20270124T140000
+LOCATION:Uferstraße 3b\, 52355 Düren
+STATUS:CONFIRMED
+X-FK-TEAM:fc-golzheim-m2
 END:VEVENT
 BEGIN:VEVENT
 UID:fc-golzheim-m1-alemannia-lendersdorf-m1-fc-golzheim-m1-270124@fussball-
