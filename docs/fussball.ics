@@ -1558,8 +1558,8 @@ DESCRIPTION:14. Spieltag: Kreisliga A Düren\; Alle Infos findest du auf Fu
  urce=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
 URL:https://www.fupa.net/match/fc-golzheim-m1-bc-oberzier-m1-261206?utm_sou
  rce=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-DTSTART;TZID=Europe/Berlin:20261206T143000
-DTEND;TZID=Europe/Berlin:20261206T160000
+DTSTART;TZID=Europe/Berlin:20261206T140000
+DTEND;TZID=Europe/Berlin:20261206T153000
 LOCATION:Herderstraße\, 52399 Merzenich
 STATUS:CONFIRMED
 X-FK-TEAM:fc-golzheim-m1
