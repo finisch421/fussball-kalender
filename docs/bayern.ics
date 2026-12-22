@@ -677,15 +677,14 @@ BEGIN:VEVENT
 UID:fc-bayern-muenchen-m1-1-fc-union-berlin-m1-fc-bayern-muenchen-m1-270213
  @fussball-kalender
 DTSTAMP:20260101T000000Z
-SUMMARY:Bayern | ⚽️ 1. FC Union Berlin - FC Bayern München (Anstoßzei
- t offen)
+SUMMARY:Bayern | ⚽️ 1. FC Union Berlin - FC Bayern München
 DESCRIPTION:21. Spieltag: Bundesliga\; Alle Infos findest du auf FuPa: http
  s://www.fupa.net/match/1-fc-union-berlin-m1-fc-bayern-muenchen-m1-270213?u
  tm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
 URL:https://www.fupa.net/match/1-fc-union-berlin-m1-fc-bayern-muenchen-m1-2
  70213?utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
+DTSTART;TZID=Europe/Berlin:20270213T153000
+DTEND;TZID=Europe/Berlin:20270213T170000
 LOCATION:An der Wuhlheide 263\, 12555 Berlin
 STATUS:CONFIRMED
 X-FK-TEAM:fc-bayern-muenchen-m1
