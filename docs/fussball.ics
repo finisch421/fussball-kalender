@@ -1890,15 +1890,14 @@ BEGIN:VEVENT
 UID:alemannia-aachen-m1-alemannia-aachen-m1-sc-fortuna-koeln-m1-270130@fuss
  ball-kalender
 DTSTAMP:20260101T000000Z
-SUMMARY:Aachen | ⚽️ Alemannia Aachen - SC Fortuna Köln (Anstoßzeit of
- fen)
+SUMMARY:Aachen | ⚽️ Alemannia Aachen - SC Fortuna Köln
 DESCRIPTION:21. Spieltag: 3. Liga\; Alle Infos findest du auf FuPa: https:/
  /www.fupa.net/match/alemannia-aachen-m1-sc-fortuna-koeln-m1-270130?utm_sou
  rce=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
 URL:https://www.fupa.net/match/alemannia-aachen-m1-sc-fortuna-koeln-m1-2701
  30?utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTART;TZID=Europe/Berlin:20270130T140000
+DTEND;TZID=Europe/Berlin:20270130T153000
 LOCATION:Krefelder Straße 205\, 52070 Aachen
 STATUS:CONFIRMED
 X-FK-TEAM:alemannia-aachen-m1
@@ -1955,32 +1954,15 @@ BEGIN:VEVENT
 UID:alemannia-aachen-m1-sv-meppen-m1-alemannia-aachen-m1-270206@fussball-ka
  lender
 DTSTAMP:20260101T000000Z
-SUMMARY:Aachen | ⚽️ SV Meppen - Alemannia Aachen (Anstoßzeit offen)
+SUMMARY:Aachen | ⚽️ SV Meppen - Alemannia Aachen
 DESCRIPTION:22. Spieltag: 3. Liga\; Alle Infos findest du auf FuPa: https:/
  /www.fupa.net/match/sv-meppen-m1-alemannia-aachen-m1-270206?utm_source=fup
  a&utm_medium=calendarabo&utm_campaign=match_schedule
 URL:https://www.fupa.net/match/sv-meppen-m1-alemannia-aachen-m1-270206?utm_
  source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+DTSTART;TZID=Europe/Berlin:20270206T140000
+DTEND;TZID=Europe/Berlin:20270206T153000
 LOCATION:Lathener Straße 15a\, 49716 Meppen
-STATUS:CONFIRMED
-X-FK-TEAM:alemannia-aachen-m1
-END:VEVENT
-BEGIN:VEVENT
-UID:alemannia-aachen-m1-alemannia-aachen-m1-fc-ingolstadt-04-m1-270213@fuss
- ball-kalender
-DTSTAMP:20260101T000000Z
-SUMMARY:Aachen | ⚽️ Alemannia Aachen - FC Ingolstadt 04 (Anstoßzeit of
- fen)
-DESCRIPTION:23. Spieltag: 3. Liga\; Alle Infos findest du auf FuPa: https:/
- /www.fupa.net/match/alemannia-aachen-m1-fc-ingolstadt-04-m1-270213?utm_sou
- rce=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-URL:https://www.fupa.net/match/alemannia-aachen-m1-fc-ingolstadt-04-m1-2702
- 13?utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-LOCATION:Krefelder Straße 205\, 52070 Aachen
 STATUS:CONFIRMED
 X-FK-TEAM:alemannia-aachen-m1
 END:VEVENT
@@ -1999,6 +1981,22 @@ DTEND;TZID=Europe/Berlin:20270213T170000
 LOCATION:An der Wuhlheide 263\, 12555 Berlin
 STATUS:CONFIRMED
 X-FK-TEAM:fc-bayern-muenchen-m1
+END:VEVENT
+BEGIN:VEVENT
+UID:alemannia-aachen-m1-alemannia-aachen-m1-fc-ingolstadt-04-m1-270213@fuss
+ ball-kalender
+DTSTAMP:20260101T000000Z
+SUMMARY:Aachen | ⚽️ Alemannia Aachen - FC Ingolstadt 04
+DESCRIPTION:23. Spieltag: 3. Liga\; Alle Infos findest du auf FuPa: https:/
+ /www.fupa.net/match/alemannia-aachen-m1-fc-ingolstadt-04-m1-270213?utm_sou
+ rce=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
+URL:https://www.fupa.net/match/alemannia-aachen-m1-fc-ingolstadt-04-m1-2702
+ 13?utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
+DTSTART;TZID=Europe/Berlin:20270213T163000
+DTEND;TZID=Europe/Berlin:20270213T180000
+LOCATION:Krefelder Straße 205\, 52070 Aachen
+STATUS:CONFIRMED
+X-FK-TEAM:alemannia-aachen-m1
 END:VEVENT
 BEGIN:VEVENT
 UID:fc-golzheim-m2-victoria-pier-schophoven-m1-fc-golzheim-m2-270214@fussba
@@ -2050,23 +2048,6 @@ STATUS:CONFIRMED
 X-FK-TEAM:fc-bayern-muenchen-m1
 END:VEVENT
 BEGIN:VEVENT
-UID:alemannia-aachen-m1-ssv-jahn-regensburg-m1-alemannia-aachen-m1-270220@f
- ussball-kalender
-DTSTAMP:20260101T000000Z
-SUMMARY:Aachen | ⚽️ SSV Jahn Regensburg - Alemannia Aachen (Anstoßzeit
-  offen)
-DESCRIPTION:24. Spieltag: 3. Liga\; Alle Infos findest du auf FuPa: https:/
- /www.fupa.net/match/ssv-jahn-regensburg-m1-alemannia-aachen-m1-270220?utm_
- source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-URL:https://www.fupa.net/match/ssv-jahn-regensburg-m1-alemannia-aachen-m1-2
- 70220?utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-LOCATION:Franz-Josef-Strauß-Allee 22\, 93053 Regensburg
-STATUS:CONFIRMED
-X-FK-TEAM:alemannia-aachen-m1
-END:VEVENT
-BEGIN:VEVENT
 UID:fc-golzheim-m2-fc-golzheim-m2-rhenania-mariaweiler-m1-270221@fussball-k
  alender
 DTSTAMP:20260101T000000Z
@@ -2081,6 +2062,22 @@ DTEND;TZID=Europe/Berlin:20270221T134500
 LOCATION:Herderstraße\, 52399 Merzenich
 STATUS:CONFIRMED
 X-FK-TEAM:fc-golzheim-m2
+END:VEVENT
+BEGIN:VEVENT
+UID:alemannia-aachen-m1-ssv-jahn-regensburg-m1-alemannia-aachen-m1-270221@f
+ ussball-kalender
+DTSTAMP:20260101T000000Z
+SUMMARY:Aachen | ⚽️ SSV Jahn Regensburg - Alemannia Aachen
+DESCRIPTION:24. Spieltag: 3. Liga\; Alle Infos findest du auf FuPa: https:/
+ /www.fupa.net/match/ssv-jahn-regensburg-m1-alemannia-aachen-m1-270221?utm_
+ source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
+URL:https://www.fupa.net/match/ssv-jahn-regensburg-m1-alemannia-aachen-m1-2
+ 70221?utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
+DTSTART;TZID=Europe/Berlin:20270221T133000
+DTEND;TZID=Europe/Berlin:20270221T150000
+LOCATION:Franz-Josef-Strauß-Allee 22\, 93053 Regensburg
+STATUS:CONFIRMED
+X-FK-TEAM:alemannia-aachen-m1
 END:VEVENT
 BEGIN:VEVENT
 UID:fc-golzheim-m1-fc-golzheim-m1-salingia-barmen-m1-270221@fussball-kalend
