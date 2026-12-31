@@ -2024,8 +2024,8 @@ DESCRIPTION:Turnierspiel: Mittelrheinpokal\; Alle Infos findest du auf FuPa
  tm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
 URL:https://www.fupa.net/match/sc-08-elsdorf-m1-alemannia-aachen-m1-270217?
  utm_source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
-DTSTART;TZID=Europe/Berlin:20270217T000000
-DTEND;TZID=Europe/Berlin:20270217T020000
+DTSTART;TZID=Europe/Berlin:20270217T190000
+DTEND;TZID=Europe/Berlin:20270217T210000
 LOCATION:Jean-Klütsch Platz\, 50189 Elsdorf
 STATUS:CONFIRMED
 X-FK-TEAM:alemannia-aachen-m1
