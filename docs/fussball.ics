@@ -1709,6 +1709,22 @@ STATUS:CONFIRMED
 X-FK-TEAM:fc-bayern-muenchen-m1
 END:VEVENT
 BEGIN:VEVENT
+UID:alemannia-aachen-m1-vfl-bochum-m1-alemannia-aachen-m1-270108@fussball-k
+ alender
+DTSTAMP:20260101T000000Z
+SUMMARY:Aachen | ⚽️ VfL Bochum - Alemannia Aachen
+DESCRIPTION:Testspiel: Testspiele\; Alle Infos findest du auf FuPa: https:/
+ /www.fupa.net/match/vfl-bochum-m1-alemannia-aachen-m1-270108?utm_source=fu
+ pa&utm_medium=calendarabo&utm_campaign=match_schedule
+URL:https://www.fupa.net/match/vfl-bochum-m1-alemannia-aachen-m1-270108?utm
+ _source=fupa&utm_medium=calendarabo&utm_campaign=match_schedule
+DTSTART;TZID=Europe/Berlin:20270108T120000
+DTEND;TZID=Europe/Berlin:20270108T133000
+LOCATION:Castroper Straße 145\, 44791 Bochum
+STATUS:CONFIRMED
+X-FK-TEAM:alemannia-aachen-m1
+END:VEVENT
+BEGIN:VEVENT
 UID:fc-bayern-muenchen-m1-borussia-moenchengladbach-m1-fc-bayern-muenchen-m
  1-270109@fussball-kalender
 DTSTAMP:20260101T000000Z
